@@ -1,0 +1,2 @@
+# Leave 3D-printing files out of the language statistics
+*.gcode -linguist-detectable
